@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 
 const PageHeader = ({
   headline,
-  mobileHeadline,
   subline,
   imageSrc,
   imageAlt = '',

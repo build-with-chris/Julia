@@ -44,7 +44,7 @@ const TestimonialCarousel = ({ testimonials = testimonialsData }) => {
                 transform: `translateX(-${currentIndex * 100}%)`,
               }}
             >
-              {testimonials.map((testimonial, index) => {
+              {testimonials.map((testimonial) => {
                 return (
                   <div
                     key={testimonial.id}

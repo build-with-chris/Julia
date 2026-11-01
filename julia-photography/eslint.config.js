@@ -27,8 +27,8 @@ export default defineConfig([
     },
   },
   {
-    // Die Serverless-Functions laufen in Node, nicht im Browser.
-    files: ['api/**/*.js'],
+    // Serverless-Functions und Hilfsskripte laufen in Node, nicht im Browser.
+    files: ['api/**/*.js', 'scripts/**/*.js'],
     languageOptions: {
       globals: globals.node,
     },

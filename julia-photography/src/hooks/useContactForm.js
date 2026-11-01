@@ -1,4 +1,4 @@
-import { useState, useCallback, useRef } from 'react';
+import { useState, useCallback, useEffect, useRef } from 'react';
 
 // Muessen zu den Namen in api/_botcheck.js passen.
 const HONEYPOT_FIELD = 'website';
@@ -7,8 +7,14 @@ const ELAPSED_FIELD = 'formTime';
 const useContactForm = (initialMessage = '') => {
   // Zeitpunkt, an dem das Formular aufgebaut wurde. Gesendet wird spaeter die
   // verstrichene Spanne, nicht dieser Zeitpunkt, damit eine falsch gestellte
-  // Uhr auf dem Geraet niemanden aussperrt.
-  const formLoadedAt = useRef(Date.now());
+  // Uhr auf dem Geraet niemanden aussperrt. Die Uhr startet nach dem ersten
+  // Rendern: Date.now() waehrend des Renderns macht das Ergebnis vom
+  // Render-Zeitpunkt abhaengig, und React darf beliebig oft rendern.
+  const formLoadedAt = useRef(0);
+
+  useEffect(() => {
+    formLoadedAt.current = Date.now();
+  }, []);
 
   const [formData, setFormData] = useState({
     firstName: '',

@@ -27,7 +27,7 @@ const GoogleReviews = () => {
           // Fallback to default values if API fails
           setReviews((prev) => ({ ...prev, loading: false }));
         }
-      } catch (error) {
+      } catch {
         // Fallback to default values if API fails
         setReviews((prev) => ({ ...prev, loading: false }));
       }

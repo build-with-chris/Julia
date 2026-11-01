@@ -1,27 +1,31 @@
 import { useState, useRef, useEffect } from 'react';
 import GoogleReviews from '../common/GoogleReviews';
 
-const VoiceMemos = () => {
-  // Audio data with real files
-  const voiceMemos = [
-    {
-      id: 1,
-      title: 'Portraitshooting',
-      audioUrl: '/Kundenstimme 2 Portraitshooting.opus',
-    },
-    {
-      id: 2,
-      title: 'Familienshooting',
-      audioUrl: '/Kundenstimme Mathias und Hannah Familienshooting.opus',
-    },
-  ];
+// Audio data with real files
+const voiceMemos = [
+  {
+    id: 1,
+    title: 'Portraitshooting',
+    audioUrl: '/Kundenstimme 2 Portraitshooting.opus',
+  },
+  {
+    id: 2,
+    title: 'Familienshooting',
+    audioUrl: '/Kundenstimme Mathias und Hannah Familienshooting.opus',
+  },
+];
 
+const VoiceMemos = () => {
   const [playingId, setPlayingId] = useState(null);
   const [currentTime, setCurrentTime] = useState({});
   const [duration, setDuration] = useState({});
   const audioRefs = useRef({});
 
   useEffect(() => {
+    // Beim Aufraeumen zeigt audioRefs.current womoeglich schon woandershin,
+    // deshalb hier festhalten.
+    const audios = audioRefs.current;
+
     // Initialize audio refs
     voiceMemos.forEach((memo) => {
       const audio = new Audio(memo.audioUrl);
@@ -52,7 +56,7 @@ const VoiceMemos = () => {
 
     return () => {
       // Cleanup
-      Object.values(audioRefs.current).forEach((audio) => {
+      Object.values(audios).forEach((audio) => {
         audio.pause();
         audio.removeEventListener('loadedmetadata', () => {});
         audio.removeEventListener('timeupdate', () => {});

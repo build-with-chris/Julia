@@ -22,8 +22,6 @@ const galleryImages = [
 
 const Hero234 = ({
   kicker = "Cinematische & emotionale Fotografie",
-  headline = "Eure Geschichte, festgehalten",
-  subtitle,
   primaryButtonText = "Jetzt Shooting buchen",
   secondaryButtonText,
   onPrimaryClick,

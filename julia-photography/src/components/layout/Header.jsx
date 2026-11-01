@@ -2,79 +2,40 @@ import { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import MobileMenu from './MobileMenu';
 
+const navItems = [
+  { id: 'home', label: 'Home', path: '/', isPage: true },
+  { id: 'paare', label: 'Paare', path: '/paare', isPage: true },
+  { id: 'hochzeiten', label: 'Hochzeiten', path: '/hochzeiten', isPage: true },
+  { id: 'portrait', label: 'Portrait', path: '/portrait', isPage: true },
+  { id: 'familie', label: 'Familie', path: '/familie', isPage: true },
+  { id: 'about', label: 'Über mich', path: '/about', isPage: true },
+  { id: 'kontakt', label: 'Kontakt', path: '/kontakt', isPage: true },
+];
+
 const Header = () => {
   const location = useLocation();
   const navigate = useNavigate();
-  const [activeSection, setActiveSection] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const navItems = [
-    { id: 'home', label: 'Home', path: '/', isPage: true },
-    { id: 'paare', label: 'Paare', path: '/paare', isPage: true },
-    { id: 'hochzeiten', label: 'Hochzeiten', path: '/hochzeiten', isPage: true },
-    { id: 'portrait', label: 'Portrait', path: '/portrait', isPage: true },
-    { id: 'familie', label: 'Familie', path: '/familie', isPage: true },
-    { id: 'about', label: 'Über mich', path: '/about', isPage: true },
-    { id: 'kontakt', label: 'Kontakt', path: '/kontakt', isPage: true },
-  ];
-
-  // Update active section based on current route
-  useEffect(() => {
-    const currentPath = location.pathname;
-    const currentItem = navItems.find(item => item.path === currentPath);
-    if (currentItem) {
-      setActiveSection(currentItem.id);
-    }
-  }, [location.pathname]);
+  // Welcher Eintrag hervorgehoben wird, steht in der Adresse. Das laesst sich
+  // beim Rendern ablesen. Ein Effekt, der es danach in den Zustand schreibt,
+  // wuerde die Kopfzeile bei jedem Seitenwechsel ein zweites Mal rendern.
+  const activeSection = navItems.find(item => item.path === location.pathname)?.id ?? 'home';
 
   const handleNavClick = (item) => {
     // If it's a separate page, navigate to it
     if (item.isPage) {
       navigate(item.path);
-      setActiveSection(item.id);
       setMobileMenuOpen(false);
     } else {
       // Otherwise scroll to section (for same-page anchors)
       const element = document.getElementById(item.id);
       if (element) {
         element.scrollIntoView({ behavior: 'smooth' });
-        setActiveSection(item.id);
         setMobileMenuOpen(false);
       }
     }
   };
-
-  // Detect active section on scroll (only on home page)
-  useEffect(() => {
-    if (location.pathname !== '/') return;
-
-    const handleScroll = () => {
-      // Only check sections that exist on the home page
-      // Note: 'kontakt' section exists on home page but should not activate the 'kontakt' nav item
-      // since 'kontakt' is a separate page
-      const homePageSections = ['home', 'services', 'kontakt'];
-      const current = homePageSections.find(section => {
-        const element = document.getElementById(section);
-        if (element) {
-          const rect = element.getBoundingClientRect();
-          return rect.top <= 100 && rect.bottom >= 100;
-        }
-        return false;
-      });
-      if (current) {
-        // Map both 'services' and 'kontakt' to 'home' for navigation highlighting
-        // since they are sections on the home page, not separate pages
-        if (current === 'services' || current === 'kontakt') {
-          setActiveSection('home');
-        } else {
-          setActiveSection(current);
-        }
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [location.pathname]);
 
   // Check if lightbox is open
   const [lightboxOpen, setLightboxOpen] = useState(false);

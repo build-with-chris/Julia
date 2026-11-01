@@ -8,7 +8,6 @@ const InternalNavigation = ({ items = [] }) => {
   useEffect(() => {
     const handleScroll = () => {
       // Check if we've scrolled past the hero (first section should be visible)
-      const firstSection = document.getElementById(items[0]?.id);
       const scrollPosition = window.scrollY;
       const isMobile = window.innerWidth < 1024;
       
@@ -69,7 +68,7 @@ const InternalNavigation = ({ items = [] }) => {
           >
             <div className="bg-white/95 backdrop-blur-sm border border-border-soft/30 rounded-lg p-3 shadow-sm">
               <ul className="space-y-1">
-                {items.map((item, index) => (
+                {items.map((item) => (
                   <li key={item.id}>
                     <button
                       onClick={() => handleClick(item.id)}
@@ -99,7 +98,7 @@ const InternalNavigation = ({ items = [] }) => {
           >
             <div className="container-custom px-4 py-3">
               <ul className="flex justify-around items-center gap-2 overflow-x-auto">
-                {items.map((item, index) => (
+                {items.map((item) => (
                   <li key={item.id} className="flex-shrink-0">
                     <button
                       onClick={() => handleClick(item.id)}

@@ -11,7 +11,7 @@ const Gallery25 = ({ images = [], enableLightbox = false }) => {
     const columns = [[], [], [], []];
     const heights = [0, 0, 0, 0];
     
-    images.forEach((image, index) => {
+    images.forEach((image) => {
       // Find column with minimum height
       const minHeightIndex = heights.indexOf(Math.min(...heights));
       
