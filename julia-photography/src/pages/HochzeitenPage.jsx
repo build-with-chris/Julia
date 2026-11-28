@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import Layout from '../components/layout/Layout';
 import PageHeader from '../components/common/PageHeader';
-import HighlightList from '../components/common/HighlightList';
 import { Ratecard2 } from '../components/ratecard2';
 import { Gallery25 } from '../components/gallery25';
 import ProcessPagination from '../components/common/ProcessPagination';
@@ -15,34 +14,6 @@ import { testimonialsData } from '../data/testimonialsData';
 
 const HochzeitenPage = () => {
   const navigate = useNavigate();
-  // Highlights Data
-  const highlights = [
-    {
-      icon: '🤝',
-      iconLabel: 'Unaufdringliche Begleitung',
-      title: 'Unaufdringliche Begleitung',
-      description: 'Ich bin da, ohne im Mittelpunkt zu stehen. Ihr könnt euren Tag genießen, während ich die Momente festhalte.',
-    },
-    {
-      icon: '☀️',
-      iconLabel: 'Natürliches Licht',
-      title: 'Natürliches Licht & Farben',
-      description: 'Ich arbeite mit dem Licht, das da ist – warm, weich und authentisch. Keine künstlichen Effekte.',
-    },
-    {
-      icon: '🎬',
-      iconLabel: 'Storytelling-Reportage',
-      title: 'Storytelling-Reportage',
-      description: 'Eure Hochzeit erzählt eine Geschichte. Ich halte sie fest – von den Vorbereitungen bis zum letzten Tanz.',
-    },
-    {
-      icon: '💝',
-      iconLabel: 'Echte Emotionen',
-      title: 'Echte Emotionen',
-      description: 'Lachen, Tränen, Berührungen – ich fange die Momente ein, die ihr für immer bewahren möchtet.',
-    },
-  ];
-
   // Packages Data
   const packages = [
     {

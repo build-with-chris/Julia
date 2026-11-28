@@ -61,30 +61,6 @@ const FamiliePage = () => {
     },
   ];
 
-  // FAQ Data
-  const faqs = [
-    {
-      question: 'Wie viele Bilder bekommen wir?',
-      answer: 'Das hängt vom gewählten Package ab. Beim Essential sind es mindestens 40, beim Extended mindestens 80 professionell bearbeitete Bilder. Ich gebe euch alle Bilder, die ich für zeigenswert halte – oft sind es mehr als angegeben.',
-    },
-    {
-      question: 'Wann bekommen wir die Bilder?',
-      answer: 'Innerhalb von 1-2 Wochen nach dem Shooting erhaltet ihr eure fertig bearbeiteten Bilder in einer schönen Online-Galerie. Einige Sneak Peeks bekommt ihr bereits nach wenigen Tagen.',
-    },
-    {
-      question: 'Können wir ein Kennenlernen vereinbaren?',
-      answer: 'Absolut! Ich finde es wichtig, dass die Chemie stimmt. Wir können uns per Videocall oder bei einem Kaffee treffen, damit ihr mich kennenlernt und wir eure Wünsche besprechen können. Völlig unverbindlich.',
-    },
-    {
-      question: 'Wo findet das Shooting statt?',
-      answer: 'Gemeinsam finden wir den perfekten Ort für euer Familien-Shooting. Ob in der Natur, zuhause oder an einem Ort, der euch bedeutet – ich berate euch gerne bei der Location-Wahl.',
-    },
-    {
-      question: 'Was sollen wir anziehen?',
-      answer: 'Am besten tragt ihr etwas, in dem ihr euch wohlfühlt und das eure Persönlichkeit widerspiegelt. Ich berate euch gerne bei der Outfit-Wahl und helfe euch, einen harmonischen Look zu finden.',
-    },
-  ];
-
   // Sort function to order images by column (first number) then row (second number)
   const sortByFilename = (images) => {
     return images.sort((a, b) => {
