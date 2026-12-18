@@ -1,4 +1,5 @@
 import { useNavigate, useLocation } from 'react-router-dom';
+import SiteCredit from './SiteCredit';
 
 const Footer = () => {
   const navigate = useNavigate();
@@ -165,6 +166,9 @@ const Footer = () => {
             <p className="text-sm text-anthracite/70 text-center md:text-right">
               &copy; {new Date().getFullYear()} Julia Mayr Photography. Alle Rechte vorbehalten.
             </p>
+          </div>
+          <div className="flex justify-center md:justify-end pt-4 text-anthracite text-left">
+            <SiteCredit />
           </div>
         </div>
       </div>
