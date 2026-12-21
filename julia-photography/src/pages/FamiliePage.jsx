@@ -9,6 +9,7 @@ import TestimonialCarousel from '../components/sections/TestimonialCarousel';
 import CTASection from '../components/sections/CTASection';
 import InternalNavigation from '../components/common/InternalNavigation';
 import SEO from '../components/common/SEO';
+import { serviceSchema } from '@/data/structuredData';
 import { testimonialsData } from '../data/testimonialsData';
 
 const FamiliePage = () => {
@@ -155,6 +156,13 @@ const FamiliePage = () => {
         title="Familienshootings München - Authentische Familienfotografie | Julia Mayr"
         description="Ehrliche Familienshootings in München und Umgebung. Lebendig, authentisch und voller Emotionen. Familienbilder, die mit jedem Jahr wertvoller werden. Packages ab 300€. Jetzt Shooting buchen!"
         image="/HeroFamilie.webp"
+        jsonLd={serviceSchema({
+          path: '/familie',
+          name: 'Familienshooting',
+          serviceType: 'Familienfotografie',
+          description: 'Familienshooting in München und Umgebung. Lebendig, authentisch und voller Emotionen.',
+          packages,
+        })}
       />
       {/* Internal Navigation */}
       <InternalNavigation items={navItems} />

@@ -9,6 +9,7 @@ import TestimonialCarousel from '../components/sections/TestimonialCarousel';
 import CTASection from '../components/sections/CTASection';
 import InternalNavigation from '../components/common/InternalNavigation';
 import SEO from '../components/common/SEO';
+import { serviceSchema } from '@/data/structuredData';
 import { testimonialsData } from '../data/testimonialsData';
 
 const PaarePage = () => {
@@ -158,9 +159,17 @@ const PaarePage = () => {
   return (
     <Layout>
       <SEO
-        title="Paarshootings München - Romantische Paarfotografie | Julia Mayr"
-        description="Authentische Paarshootings in München und Umgebung. Cinematische, emotionale Fotografie mit natürlichem Licht. Eure Liebe in ehrlichen Bildern festgehalten. Packages ab 250€. Jetzt Shooting buchen!"
+        title="Paarshooting in München und Umgebung | Fotografin Julia Mayr"
+        description="Paarshooting in München und Umgebung, ohne steife Posen: im goldenen Abendlicht, in der Natur oder an eurem Lieblingsort in der Stadt. Pakete ab 250 €, Anfahrt im Raum München inklusive."
         image="/HeroPaar.webp"
+        jsonLd={serviceSchema({
+          path: '/paare',
+          name: 'Paarshooting',
+          serviceType: 'Paarfotografie',
+          alternateName: 'Pärchenshooting',
+          description: 'Paarshooting in München und Umgebung ohne steife Posen oder gestellte Momente. Im goldenen Licht des Sonnenuntergangs, in der Natur oder an eurem Lieblingsort in der Stadt.',
+          packages,
+        })}
       />
       {/* Internal Navigation */}
       <InternalNavigation items={navItems} />
@@ -188,7 +197,7 @@ const PaarePage = () => {
           <div className="max-w-4xl mx-auto">
             <motion.div className="text-center mb-12" variants={fadeInUp}>
               <p className="text-sm uppercase tracking-wider text-warm-accent font-medium mb-4">
-                Was euch erwartet
+                Paarshooting in München und Umgebung
               </p>
               <h2 className="text-3xl md:text-4xl lg:text-5xl text-anthracite mb-8">
                 Eure Liebe, festgehalten

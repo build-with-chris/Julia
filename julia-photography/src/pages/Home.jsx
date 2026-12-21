@@ -31,8 +31,8 @@ const Home = () => {
   return (
     <Layout>
       <SEO
-        title="Julia Mayr Photography - Hochzeits-, Paar- & Portraitshootings München"
-        description="Authentische Hochzeits-, Paar- und Portraitshootings in München und Umgebung. Cinematische, emotionale Fotografie mit natürlichem Licht. Jetzt unverbindliches Shooting buchen!"
+        title="Fotografin in München und Umgebung | Julia Mayr Photography"
+        description="Julia Mayr fotografiert Portraits, Paare, Familien und Hochzeiten in München und Umgebung. Natürliches Licht, echte Momente statt gestellter Posen. Unverbindlich anfragen."
         image="/LP_Hochzeit.webp"
       />
       {/* Hero Section - Hero234 Block */}

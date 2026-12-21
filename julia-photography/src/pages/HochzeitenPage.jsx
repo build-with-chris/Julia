@@ -10,6 +10,7 @@ import TestimonialCarousel from '../components/sections/TestimonialCarousel';
 import CTASection from '../components/sections/CTASection';
 import InternalNavigation from '../components/common/InternalNavigation';
 import SEO from '../components/common/SEO';
+import { serviceSchema, faqSchema } from '@/data/structuredData';
 import { testimonialsData } from '../data/testimonialsData';
 
 const HochzeitenPage = () => {
@@ -64,7 +65,7 @@ const HochzeitenPage = () => {
   const faqs = [
     {
       question: 'Wie viele Bilder bekommen wir?',
-      answer: 'Das hängt vom gewählten Package ab. Ihr könnt mir ungefähr 100 bearbeiteten Bildern pro Stunde rechnen. Ich gebe euch alle Bilder, die ich für zeigenswert halte – oft sind es mehr als angegeben.',
+      answer: 'Das hängt vom gewählten Package ab. Ihr könnt mit ungefähr 100 bearbeiteten Bildern pro Stunde rechnen. Ich gebe euch alle Bilder, die ich für zeigenswert halte – oft sind es mehr als angegeben.',
     },
     {
       question: 'Wann bekommen wir die Bilder?',
@@ -296,6 +297,17 @@ const HochzeitenPage = () => {
         title="Hochzeitsfotografie München - Authentische Reportagen | Julia Mayr"
         description="Authentische Hochzeitsreportagen in München, Bayern und weltweit. Cinematische, emotionale Fotografie von Getting Ready bis zur Party. Packages ab 600€. Jetzt unverbindlich anfragen!"
         image="/HeroHochzeit.webp"
+        jsonLd={[
+          serviceSchema({
+            path: '/hochzeiten',
+            name: 'Hochzeitsfotografie',
+            serviceType: 'Hochzeitsfotografie',
+            description: 'Hochzeitsreportagen vom Getting Ready bis zur Party. Anfahrt im Raum München, Augsburg und Landshut inklusive, andere Regionen und Ausland auf Anfrage.',
+            packages,
+            areaServed: ['München', 'Augsburg', 'Landshut'],
+          }),
+          faqSchema(faqs),
+        ]}
       />
       {/* Internal Navigation */}
       <InternalNavigation items={navItems} />

@@ -9,6 +9,7 @@ import TestimonialCarousel from '../components/sections/TestimonialCarousel';
 import CTASection from '../components/sections/CTASection';
 import InternalNavigation from '../components/common/InternalNavigation';
 import SEO from '../components/common/SEO';
+import { serviceSchema } from '@/data/structuredData';
 import { testimonialsData } from '../data/testimonialsData';
 
 const PortraitPage = () => {
@@ -152,9 +153,17 @@ const PortraitPage = () => {
   return (
     <Layout>
       <SEO
-        title="Portraitfotografie München - Individuelle Portraitshootings | Julia Mayr"
-        description="Individuelle Portraitshootings in München und Umgebung. Authentisch, natürlich und voller Persönlichkeit. Packages ab 200€. Zeigt euch, wie schön ihr wirklich seid. Jetzt Shooting buchen!"
+        title="Portraitshooting in München und Umgebung | Fotografin Julia Mayr"
+        description="Portraitshooting in München und Umgebung: in der Natur, im Studio oder an eurem Lieblingsort. Mit Vorgespräch und Location-Beratung. Pakete ab 200 €, Anfahrt im Raum München inklusive."
         image="/LP_Portrait.webp"
+        jsonLd={serviceSchema({
+          path: '/portrait',
+          name: 'Portraitshooting',
+          serviceType: 'Portraitfotografie',
+          alternateName: 'Porträtshooting',
+          description: 'Portraitshooting in München und Umgebung, in der Natur, im Studio oder an einem Ort, der euch etwas bedeutet. Natürliches Licht, entspannte Atmosphäre, keine Maskerade.',
+          packages,
+        })}
       />
       {/* Internal Navigation */}
       <InternalNavigation items={navItems} />
@@ -183,7 +192,7 @@ const PortraitPage = () => {
           <div className="max-w-4xl mx-auto">
             <motion.div className="text-center mb-12" variants={fadeInUp}>
               <p className="text-sm uppercase tracking-wider text-warm-accent font-medium mb-4">
-                Was euch erwartet
+                Portraitshooting in München und Umgebung
               </p>
               <h2 className="text-3xl md:text-4xl lg:text-5xl text-anthracite mb-8">
                 Eure Persönlichkeit, festgehalten

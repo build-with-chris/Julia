@@ -49,7 +49,7 @@ const AboutPage = () => {
     <Layout>
       <SEO
         title="Über mich - Julia Mayr Photography | Fotografin München"
-        description="Julia Mayr – Fotografin aus dem Herzen Bayerns, verliebt in echte Momente und natürliches Licht. Authentische Hochzeits-, Paar- und Portraitshootings. Erfahre mehr über meine Geschichte und Vision."
+        description="Julia Mayr, Fotografin aus dem Herzen Bayerns, verliebt in echte Momente und natürliches Licht. Authentische Hochzeits-, Paar- und Portraitshootings. Erfahre mehr über meine Geschichte und Vision."
         image="/About.webp"
       />
       {/* Hero Section with Portrait */}

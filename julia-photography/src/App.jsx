@@ -1,14 +1,11 @@
-import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
-import Home from './pages/Home';
-import PaarePage from './pages/PaarePage';
-import HochzeitenPage from './pages/HochzeitenPage';
-import PortraitPage from './pages/PortraitPage';
-import FamiliePage from './pages/FamiliePage';
-import AboutPage from './pages/AboutPage';
-import ContactPage from './pages/ContactPage';
-import ImpressumPage from './pages/ImpressumPage';
-import DatenschutzPage from './pages/DatenschutzPage';
+import { lazy, Suspense, useEffect } from 'react';
+import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
+import { routes } from './routes';
+
+// Jede Seite ist ein eigenes JS-Paket. Der Router kommt von aussen:
+// BrowserRouter im Browser (main.jsx), StaticRouter beim Vorrendern
+// (entry-server.jsx).
+const pages = routes.map((route) => ({ ...route, Page: lazy(route.load) }));
 
 // Component to ensure scrolling is enabled on route changes
 function ScrollToTop() {
@@ -26,24 +23,23 @@ function ScrollToTop() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/paare" element={<PaarePage />} />
-        <Route path="/hochzeiten" element={<HochzeitenPage />} />
-        <Route path="/portrait" element={<PortraitPage />} />
-        <Route path="/familie" element={<FamiliePage />} />
-        <Route path="/about" element={<AboutPage />} />
-        <Route path="/kontakt" element={<ContactPage />} />
-        <Route path="/impressum" element={<ImpressumPage />} />
-        <Route path="/datenschutz" element={<DatenschutzPage />} />
-        {/* Unbekannte Pfade auf die Startseite. Ohne das zeigt jeder Tippfehler
-            und jeder alte Link, etwa auf die entfernte Koenigsbrunn-Anmeldung,
-            eine weisse Seite. */}
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Routes>
-    </BrowserRouter>
+      {/* Beim Hydrieren einer vorgerenderten Seite bleibt deren HTML stehen,
+          bis das JS-Paket der Seite geladen ist. Bei einem Seitenwechsel
+          zeigt der Router die alte Seite, bis die neue bereit ist. */}
+      <Suspense fallback={null}>
+        <Routes>
+          {pages.map(({ path, Page }) => (
+            <Route key={path} path={path} element={<Page />} />
+          ))}
+          {/* Unbekannte Pfade auf die Startseite. Ohne das zeigt jeder Tippfehler
+              und jeder alte Link, etwa auf die entfernte Koenigsbrunn-Anmeldung,
+              eine weisse Seite. Der Server antwortet dort mit 404. */}
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </Suspense>
+    </>
   );
 }
 
