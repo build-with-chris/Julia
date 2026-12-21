@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Kamera-Originale: liegen lokal, gehen weder ins Repo noch ins Deployment.
+# Webfassungen erzeugt npm run optimize-images nach public/.
+/originals/
+# Mac-Metadaten von externen Laufwerken
+._*

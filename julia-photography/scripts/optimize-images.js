@@ -1,6 +1,16 @@
+/**
+ * Macht aus Kamera-Originalen unter originals/ Webfassungen unter public/.
+ *
+ * originals/ ist per .gitignore ausgeschlossen und geht nicht ins Deployment.
+ * Die Ordnerstruktur wird gespiegelt: originals/Paare/1-1.jpg wird zu
+ * public/Paare/1-1.webp. Gibt es die Webfassung schon, bleibt sie unberuehrt.
+ * Zum Neuerzeugen die Webfassung vorher loeschen.
+ *
+ * Danach `npm run responsive-images` laufen lassen.
+ */
 import sharp from 'sharp';
-import { readdir, stat } from 'fs/promises';
-import { join, dirname, extname, basename } from 'path';
+import { readdir, stat, mkdir, access } from 'fs/promises';
+import { join, dirname, extname, basename, relative } from 'path';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -16,7 +26,8 @@ const CONFIG = {
   webpQuality: 85,
   // JPEG quality if keeping JPEG format
   jpegQuality: 85,
-  // Public directory path
+  // Kamera-Originale (nicht im Repo) und Ziel fuer die Webfassungen
+  originalsDir: join(__dirname, '..', 'originals'),
   publicDir: join(__dirname, '..', 'public'),
   // File size threshold in bytes (3MB = 3145728 bytes)
   sizeThreshold: 3145728,
@@ -36,7 +47,8 @@ async function findImages(dir, fileList = []) {
     
     if (fileStat.isDirectory()) {
       await findImages(filePath, fileList);
-    } else {
+    } else if (!file.startsWith('._')) {
+      // ._-Dateien sind Mac-Metadaten von externen Laufwerken, keine Bilder.
       const ext = extname(file).toLowerCase();
       if (CONFIG.supportedFormats.includes(ext) || CONFIG.supportedFormats.includes(extname(file))) {
         fileList.push(filePath);
@@ -73,12 +85,22 @@ async function optimizeImage(inputPath) {
   try {
     const originalSize = await getFileSize(inputPath);
     const ext = extname(inputPath).toLowerCase();
+    // basename entfernt die Endung nur bei passender Schreibweise. Aus
+    // "1-3.JPG" wird deshalb "1-3.JPG.webp". Die Seiten verweisen auf genau
+    // diese Namen, also bewusst so lassen.
     const baseName = basename(inputPath, ext);
-    const dir = dirname(inputPath);
-    
-    // Output path: same directory, .webp extension
+    const dir = join(CONFIG.publicDir, relative(CONFIG.originalsDir, dirname(inputPath)));
     const outputPath = join(dir, `${baseName}.webp`);
-    
+
+    try {
+      await access(outputPath);
+      console.log(`⏭️  Vorhanden: ${relative(CONFIG.publicDir, outputPath)}`);
+      return { optimized: false, reason: 'exists' };
+    } catch {
+      // Webfassung fehlt noch, also erzeugen.
+    }
+    await mkdir(dir, { recursive: true });
+
     console.log(`\n📸 Processing: ${inputPath}`);
     console.log(`   Original size: ${formatBytes(originalSize)}`);
     
@@ -143,13 +165,19 @@ async function optimizeImage(inputPath) {
  */
 async function main() {
   console.log('🚀 Starting image optimization...\n');
-  console.log(`📁 Scanning directory: ${CONFIG.publicDir}`);
+  console.log(`📁 Scanning directory: ${CONFIG.originalsDir}`);
   console.log(`📏 Max dimensions: ${CONFIG.maxWidth}x${CONFIG.maxHeight}px`);
   console.log(`🎨 WebP quality: ${CONFIG.webpQuality}%\n`);
   
   try {
     // Find all images
-    const images = await findImages(CONFIG.publicDir);
+    try {
+      await access(CONFIG.originalsDir);
+    } catch {
+      console.log('Kein Ordner originals/ vorhanden. Kamera-Originale dort ablegen, Struktur wie in public/.');
+      return;
+    }
+    const images = await findImages(CONFIG.originalsDir);
     
     if (images.length === 0) {
       console.log('✅ No images found to optimize.');
@@ -182,8 +210,8 @@ async function main() {
       console.log(`📦 New total: ${formatBytes(totalNew)}`);
       console.log(`💾 Total savings: ${formatBytes(totalSavings)} (${totalSavingsPercent}%)`);
       console.log('='.repeat(60));
-      console.log('\n💡 Tip: Update your code to use .webp files instead of .jpg/.jpeg');
-      console.log('   Original files are kept - you can delete them manually if needed.\n');
+      console.log('\n💡 Weiter mit: npm run responsive-images');
+      console.log('   Die Originale bleiben in originals/ und gehen nicht ins Repo.\n');
     } else {
       console.log('\n✅ All images are already optimized!\n');
     }
