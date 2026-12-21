@@ -112,7 +112,6 @@ const FamiliePage = () => {
         src,
         alt: `Familienshooting Portfolio ${index + 1} - Lebendige Familienfotografie von Julia Mayr`,
         orientation: 'portrait',
-        priority: index < 4,
       };
     })
   );

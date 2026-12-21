@@ -90,13 +90,11 @@ const HochzeitenPage = () => {
       id: 1,
       src: '/GettingReady/Annika & Markus-52.webp',
       alt: 'Getting Ready Moment',
-      priority: true,
     },
     {
       id: 2,
       src: '/GettingReady/Annika & Markus-77.webp',
       alt: 'Braut beim Anziehen',
-      priority: true,
     },
     {
       id: 3,
@@ -186,7 +184,6 @@ const HochzeitenPage = () => {
         id: index + 1,
         src,
         alt: `Brautpaarfotos Portfolio ${index + 1} - Romantische Hochzeitsfotografie von Julia Mayr`,
-        priority: index < 4,
       };
     })
   );
@@ -206,7 +203,6 @@ const HochzeitenPage = () => {
         id: index + 1,
         src,
         alt: `Hochzeitszeremonie Portfolio ${index + 1} - Emotionale Trauungsmomente dokumentiert`,
-        priority: index < 4,
       };
     })
   );

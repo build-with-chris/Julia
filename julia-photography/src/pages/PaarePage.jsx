@@ -118,7 +118,6 @@ const PaarePage = () => {
         id: index + 1,
         src,
         alt,
-        priority: index < 4,
       };
     })
   );

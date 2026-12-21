@@ -73,6 +73,8 @@ const Header = () => {
             <img
               src="/Logo Julia.avif"
               alt="Julia Mayr Photography"
+              width={744}
+              height={242}
               className="h-9 md:h-11 w-auto"
             />
           </button>

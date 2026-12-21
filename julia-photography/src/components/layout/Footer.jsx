@@ -74,6 +74,8 @@ const Footer = () => {
             >
               <img
                 src={image.src}
+                width={400}
+                height={400}
                 alt={`Instagram Portfolio ${index + 1} - Julia Mayr Photography auf Instagram`}
                 className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                 loading="lazy"
@@ -92,7 +94,10 @@ const Footer = () => {
             <img
               src="/Logo Julia.avif"
               alt="Julia Mayr Photography"
+              width={744}
+              height={242}
               className="h-20 md:h-32 w-auto"
+              loading="lazy"
             />
           </div>
 

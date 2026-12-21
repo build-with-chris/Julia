@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import useContactForm from "../hooks/useContactForm";
+import { responsiveImage } from "../lib/responsiveImage";
 
 const Contact19 = () => {
   const [searchParams] = useSearchParams();
@@ -289,9 +290,11 @@ const Contact19 = () => {
           </div>
 
           {/* Right Side - Image - Full Width Right */}
+          {/* Erst ab lg sichtbar. Darunter steht in sizes 1px, damit ein Handy
+              nur die kleinste Fassung laedt statt des vollen Bildes. */}
           <div className="hidden lg:block h-full w-full overflow-hidden">
             <img
-              src="/Kontakt.webp"
+              {...responsiveImage('/Kontakt.webp', '(min-width: 1024px) 50vw, 1px')}
               alt="Julia Mayr - Fotografin für Hochzeits-, Paar- und Portraitshootings in München"
               className="h-full w-full object-cover"
               style={{ objectPosition: '50% 60%' }}

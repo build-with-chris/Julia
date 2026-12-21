@@ -112,7 +112,6 @@ const PortraitPage = () => {
         src,
         alt: `Portraitfotografie Portfolio ${index + 1} - Individuelle Portraits von Julia Mayr`,
         orientation: 'portrait',
-        priority: index < 4,
       };
     })
   );

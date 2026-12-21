@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import { responsiveImage } from "@/lib/responsiveImage";
 
 const galleryImages = [
   [
@@ -75,7 +76,7 @@ const Hero234 = ({
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.3 }}>
                 <img
-                  src={image}
+                  {...responsiveImage(image, rowIndex === 1 ? "280px" : "240px")}
                   alt={`Portfolio Fotografie ${imageIndex + 1} - Cinematische und emotionale Bilder von Julia Mayr`}
                   className="h-full w-full object-cover"
                   loading={rowIndex === 0 && imageIndex < 6 ? "eager" : "lazy"} />

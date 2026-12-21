@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { responsiveImage } from '../lib/responsiveImage';
 import Layout from '../components/layout/Layout';
 import CTASection from '../components/sections/CTASection';
 import SEO from '../components/common/SEO';
@@ -60,7 +61,7 @@ const AboutPage = () => {
               <div className="order-2 md:order-1">
                 <div className="relative overflow-hidden rounded-lg aspect-[3/4] shadow-xl">
                   <img
-                    src="/About.webp"
+                    {...responsiveImage('/About.webp', '(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw')}
                     alt="Julia Mayr Portrait"
                     className="w-full h-full object-cover grayscale"
                   />

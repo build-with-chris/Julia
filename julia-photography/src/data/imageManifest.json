@@ -1,0 +1,2040 @@
+{
+  "/About.webp": {
+    "width": 1280,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/about-480-931a66b1.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/about-640-931a66b1.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/about-960-931a66b1.webp"
+      }
+    ]
+  },
+  "/Familien/1-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/1-1-480-5b3cc9b5.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/1-1-640-5b3cc9b5.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/1-1-960-5b3cc9b5.webp"
+      }
+    ]
+  },
+  "/Familien/1-2.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/1-2-480-557266cd.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/1-2-640-557266cd.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/1-2-960-557266cd.webp"
+      }
+    ]
+  },
+  "/Familien/1-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/1-3-480-b180b8aa.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/1-3-640-b180b8aa.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/1-3-960-b180b8aa.webp"
+      }
+    ]
+  },
+  "/Familien/1-4.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/1-4-480-8fc24528.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/1-4-640-8fc24528.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/1-4-960-8fc24528.webp"
+      }
+    ]
+  },
+  "/Familien/1-5.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/1-5-480-e3ca4085.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/1-5-640-e3ca4085.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/1-5-960-e3ca4085.webp"
+      }
+    ]
+  },
+  "/Familien/2-1.webp": {
+    "width": 1920,
+    "height": 1277,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/2-1-480-b783abe5.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/2-1-640-b783abe5.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/2-1-960-b783abe5.webp"
+      }
+    ]
+  },
+  "/Familien/2-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/2-2-480-1267f5a2.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/2-2-640-1267f5a2.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/2-2-960-1267f5a2.webp"
+      }
+    ]
+  },
+  "/Familien/2-3.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/2-3-480-1486724f.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/2-3-640-1486724f.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/2-3-960-1486724f.webp"
+      }
+    ]
+  },
+  "/Familien/2-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/2-4-480-7d235846.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/2-4-640-7d235846.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/2-4-960-7d235846.webp"
+      }
+    ]
+  },
+  "/Familien/2-5.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/2-5-480-242b1395.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/2-5-640-242b1395.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/2-5-960-242b1395.webp"
+      }
+    ]
+  },
+  "/Familien/3-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/3-1-480-82469004.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/3-1-640-82469004.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/3-1-960-82469004.webp"
+      }
+    ]
+  },
+  "/Familien/3-2.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/3-2-480-ea188900.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/3-2-640-ea188900.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/3-2-960-ea188900.webp"
+      }
+    ]
+  },
+  "/Familien/3-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/3-3-480-a80487ad.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/3-3-640-a80487ad.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/3-3-960-a80487ad.webp"
+      }
+    ]
+  },
+  "/Familien/3-4.webp": {
+    "width": 1919,
+    "height": 1579,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/3-4-480-98a26039.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/3-4-640-98a26039.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/3-4-960-98a26039.webp"
+      }
+    ]
+  },
+  "/Familien/4-1.webp": {
+    "width": 1920,
+    "height": 1277,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/4-1-480-3da1f141.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/4-1-640-3da1f141.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/4-1-960-3da1f141.webp"
+      }
+    ]
+  },
+  "/Familien/4-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/4-2-480-c300c915.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/4-2-640-c300c915.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/4-2-960-c300c915.webp"
+      }
+    ]
+  },
+  "/Familien/4-3.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/4-3-480-f642dd2a.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/4-3-640-f642dd2a.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/4-3-960-f642dd2a.webp"
+      }
+    ]
+  },
+  "/Familien/4-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/familien/4-4-480-e5d59132.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/familien/4-4-640-e5d59132.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/familien/4-4-960-e5d59132.webp"
+      }
+    ]
+  },
+  "/footer/1-nicht mobil.webp": {
+    "width": 400,
+    "height": 400,
+    "variants": []
+  },
+  "/footer/2.webp": {
+    "width": 400,
+    "height": 400,
+    "variants": []
+  },
+  "/footer/3.webp": {
+    "width": 400,
+    "height": 400,
+    "variants": []
+  },
+  "/footer/4.webp": {
+    "width": 400,
+    "height": 400,
+    "variants": []
+  },
+  "/footer/5.webp": {
+    "width": 400,
+    "height": 400,
+    "variants": []
+  },
+  "/footer/6nicht mobil.webp": {
+    "width": 400,
+    "height": 400,
+    "variants": []
+  },
+  "/GettingReady/Annika & Markus-52.webp": {
+    "width": 467,
+    "height": 700,
+    "variants": []
+  },
+  "/GettingReady/Annika & Markus-77.webp": {
+    "width": 467,
+    "height": 700,
+    "variants": []
+  },
+  "/GettingReady/Martin und Melli_Paarshooting-140.webp": {
+    "width": 1050,
+    "height": 700,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/gettingready/martin-und-melli-paarshooting-140-480-8bbd4fe7.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/gettingready/martin-und-melli-paarshooting-140-640-8bbd4fe7.webp"
+      }
+    ]
+  },
+  "/GettingReady/Restaurant-25.webp": {
+    "width": 467,
+    "height": 700,
+    "variants": []
+  },
+  "/GettingReady/untitled-117-2.webp": {
+    "width": 1050,
+    "height": 700,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/gettingready/untitled-117-2-480-ec68da84.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/gettingready/untitled-117-2-640-ec68da84.webp"
+      }
+    ]
+  },
+  "/GettingReady/untitled-129-2.webp": {
+    "width": 467,
+    "height": 700,
+    "variants": []
+  },
+  "/GettingReady/untitled-151-2.webp": {
+    "width": 467,
+    "height": 700,
+    "variants": []
+  },
+  "/GettingReady/untitled-160-2.webp": {
+    "width": 467,
+    "height": 700,
+    "variants": []
+  },
+  "/GettingReady/untitled-361.webp": {
+    "width": 1050,
+    "height": 700,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/gettingready/untitled-361-480-069622c8.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/gettingready/untitled-361-640-069622c8.webp"
+      }
+    ]
+  },
+  "/Hero234/1oben.webp": {
+    "width": 746,
+    "height": 932,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hero234/1oben-480-70d61b99.webp"
+      }
+    ]
+  },
+  "/Hero234/1unten.webp": {
+    "width": 560,
+    "height": 700,
+    "variants": []
+  },
+  "/Hero234/2oben.webp": {
+    "width": 2305,
+    "height": 2881,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hero234/2oben-480-43257818.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hero234/2oben-640-43257818.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hero234/2oben-960-43257818.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/hero234/2oben-1600-43257818.webp"
+      }
+    ]
+  },
+  "/Hero234/2unten.webp": {
+    "width": 560,
+    "height": 700,
+    "variants": []
+  },
+  "/Hero234/3oben.webp": {
+    "width": 480,
+    "height": 600,
+    "variants": []
+  },
+  "/Hero234/3unten.webp": {
+    "width": 560,
+    "height": 700,
+    "variants": []
+  },
+  "/Hero234/4oben.webp": {
+    "width": 480,
+    "height": 600,
+    "variants": []
+  },
+  "/Hero234/4unten.webp": {
+    "width": 560,
+    "height": 700,
+    "variants": []
+  },
+  "/Hero234/5oben.webp": {
+    "width": 480,
+    "height": 600,
+    "variants": []
+  },
+  "/Hero234/5unten.webp": {
+    "width": 2826,
+    "height": 3532,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hero234/5unten-480-f8748142.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hero234/5unten-640-f8748142.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hero234/5unten-960-f8748142.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/hero234/5unten-1600-f8748142.webp"
+      }
+    ]
+  },
+  "/Hero234/6oben.webp": {
+    "width": 480,
+    "height": 600,
+    "variants": []
+  },
+  "/Hero234/6unten.webp": {
+    "width": 2715,
+    "height": 3394,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hero234/6unten-480-31053fab.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hero234/6unten-640-31053fab.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hero234/6unten-960-31053fab.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/hero234/6unten-1600-31053fab.webp"
+      }
+    ]
+  },
+  "/HeroFamilie.webp": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/herofamilie-480-b36c40ed.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/herofamilie-640-b36c40ed.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/herofamilie-960-b36c40ed.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/herofamilie-1600-b36c40ed.webp"
+      },
+      {
+        "width": 2400,
+        "src": "/img/herofamilie-2400-b36c40ed.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/img/herofamilie-2880-b36c40ed.webp"
+      }
+    ]
+  },
+  "/HeroHochzeit.webp": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/herohochzeit-480-1479c3c5.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/herohochzeit-640-1479c3c5.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/herohochzeit-960-1479c3c5.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/herohochzeit-1600-1479c3c5.webp"
+      },
+      {
+        "width": 2400,
+        "src": "/img/herohochzeit-2400-1479c3c5.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/img/herohochzeit-2880-1479c3c5.webp"
+      }
+    ]
+  },
+  "/HeroPaar.webp": {
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/heropaar-480-9e8a72cb.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/heropaar-640-9e8a72cb.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/heropaar-960-9e8a72cb.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/heropaar-1600-9e8a72cb.webp"
+      },
+      {
+        "width": 2400,
+        "src": "/img/heropaar-2400-9e8a72cb.webp"
+      },
+      {
+        "width": 2880,
+        "src": "/img/heropaar-2880-9e8a72cb.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/1-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/1-1-480-b00eba97.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/1-1-640-b00eba97.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/1-1-960-b00eba97.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/1-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/1-2-480-a99912c6.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/1-2-640-a99912c6.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/1-2-960-a99912c6.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/1-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/1-3-480-1d5ee16f.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/1-3-640-1d5ee16f.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/1-3-960-1d5ee16f.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/1-4.webp": {
+    "width": 1920,
+    "height": 1361,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/1-4-480-00e30226.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/1-4-640-00e30226.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/1-4-960-00e30226.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/2-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/2-1-480-34552702.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/2-1-640-34552702.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/2-1-960-34552702.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/2-2.webp": {
+    "width": 1920,
+    "height": 1411,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/2-2-480-7ce97afa.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/2-2-640-7ce97afa.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/2-2-960-7ce97afa.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/2-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/2-3-480-7d9aba96.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/2-3-640-7d9aba96.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/2-3-960-7d9aba96.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/2-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/2-4-480-977fc80a.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/2-4-640-977fc80a.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/2-4-960-977fc80a.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/3-1.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/3-1-480-5a311084.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/3-1-640-5a311084.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/3-1-960-5a311084.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/3-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/3-2-480-d7b83835.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/3-2-640-d7b83835.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/3-2-960-d7b83835.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/3-3.webp": {
+    "width": 1673,
+    "height": 1919,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/3-3-480-04704dec.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/3-3-640-04704dec.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/3-3-960-04704dec.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/3-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/3-4-480-0d6a0ac1.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/3-4-640-0d6a0ac1.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/3-4-960-0d6a0ac1.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/4-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/4-1-480-07ae49a8.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/4-1-640-07ae49a8.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/4-1-960-07ae49a8.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/4-2.webp": {
+    "width": 1920,
+    "height": 1305,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/4-2-480-2a3604c9.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/4-2-640-2a3604c9.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/4-2-960-2a3604c9.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/4-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/4-3-480-8418d5fd.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/4-3-640-8418d5fd.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/4-3-960-8418d5fd.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Paarshooting/4-4.JPG.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/paarshooting/4-4-jpg-480-e0634182.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/paarshooting/4-4-jpg-640-e0634182.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/paarshooting/4-4-jpg-960-e0634182.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/1-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/1-1-480-4ff59a18.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/1-1-640-4ff59a18.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/1-1-960-4ff59a18.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/1-2.webp": {
+    "width": 1713,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/1-2-480-990906db.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/1-2-640-990906db.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/1-2-960-990906db.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/1-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/1-3-480-e8187fef.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/1-3-640-e8187fef.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/1-3-960-e8187fef.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/2-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/2-1-480-f048189b.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/2-1-640-f048189b.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/2-1-960-f048189b.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/2-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/2-2-480-e2320e4a.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/2-2-640-e2320e4a.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/2-2-960-e2320e4a.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/2-3.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/2-3-480-405a2b85.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/2-3-640-405a2b85.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/2-3-960-405a2b85.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/3-1.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/3-1-480-3374e7c8.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/3-1-640-3374e7c8.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/3-1-960-3374e7c8.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/3-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/3-2-480-71c9d8a7.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/3-2-640-71c9d8a7.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/3-2-960-71c9d8a7.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/3-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/3-3-480-7deffdee.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/3-3-640-7deffdee.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/3-3-960-7deffdee.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/4-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/4-1-480-88f8fb9f.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/4-1-640-88f8fb9f.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/4-1-960-88f8fb9f.webp"
+      }
+    ]
+  },
+  "/Hochzeiten/Zeremonie/4-2.webp": {
+    "width": 1920,
+    "height": 1463,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/hochzeiten/zeremonie/4-2-480-f6d486e5.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/hochzeiten/zeremonie/4-2-640-f6d486e5.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/hochzeiten/zeremonie/4-2-960-f6d486e5.webp"
+      }
+    ]
+  },
+  "/JM006086.JPG.webp": {
+    "width": 1616,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/jm006086-jpg-480-9600ae6f.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/jm006086-jpg-640-9600ae6f.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/jm006086-jpg-960-9600ae6f.webp"
+      }
+    ]
+  },
+  "/JM006204.JPG.webp": {
+    "width": 1616,
+    "height": 1080,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/jm006204-jpg-480-d9b79af2.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/jm006204-jpg-640-d9b79af2.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/jm006204-jpg-960-d9b79af2.webp"
+      }
+    ]
+  },
+  "/Kontakt.webp": {
+    "width": 1080,
+    "height": 1616,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/kontakt-480-3b970053.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/kontakt-640-3b970053.webp"
+      }
+    ]
+  },
+  "/logos/artist-webdesign-mark-light.webp": {
+    "width": 520,
+    "height": 320,
+    "variants": []
+  },
+  "/logos/artist-webdesign-mark.webp": {
+    "width": 520,
+    "height": 320,
+    "variants": []
+  },
+  "/LP_Family.webp": {
+    "width": 1200,
+    "height": 960,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/lp-family-480-f016b6e4.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/lp-family-640-f016b6e4.webp"
+      }
+    ]
+  },
+  "/LP_Hochzeit.webp": {
+    "width": 1200,
+    "height": 960,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/lp-hochzeit-480-7a2937f8.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/lp-hochzeit-640-7a2937f8.webp"
+      }
+    ]
+  },
+  "/LP_Paar.JPG.webp": {
+    "width": 962,
+    "height": 1440,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/lp-paar-jpg-480-bf008a98.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/lp-paar-jpg-640-bf008a98.webp"
+      }
+    ]
+  },
+  "/LP_Portrait.webp": {
+    "width": 1200,
+    "height": 960,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/lp-portrait-480-9282fb36.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/lp-portrait-640-9282fb36.webp"
+      }
+    ]
+  },
+  "/Paare/1-1.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-1-480-6c26d1c7.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-1-640-6c26d1c7.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-1-960-6c26d1c7.webp"
+      }
+    ]
+  },
+  "/Paare/1-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-2-480-954de670.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-2-640-954de670.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-2-960-954de670.webp"
+      }
+    ]
+  },
+  "/Paare/1-3.JPG.webp": {
+    "width": 1920,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-3-jpg-480-f5b520b5.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-3-jpg-640-f5b520b5.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-3-jpg-960-f5b520b5.webp"
+      }
+    ]
+  },
+  "/Paare/1-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-4-480-2d2dcba0.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-4-640-2d2dcba0.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-4-960-2d2dcba0.webp"
+      }
+    ]
+  },
+  "/Paare/1-5.webp": {
+    "width": 1919,
+    "height": 1309,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-5-480-e95f0f53.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-5-640-e95f0f53.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-5-960-e95f0f53.webp"
+      }
+    ]
+  },
+  "/Paare/1-6.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-6-480-1ee50f02.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-6-640-1ee50f02.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-6-960-1ee50f02.webp"
+      }
+    ]
+  },
+  "/Paare/1-7.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/1-7-480-ae757407.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/1-7-640-ae757407.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/1-7-960-ae757407.webp"
+      }
+    ]
+  },
+  "/Paare/2-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-1-480-16c761eb.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-1-640-16c761eb.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/2-1-960-16c761eb.webp"
+      }
+    ]
+  },
+  "/Paare/2-2.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-2-480-3444c2dd.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-2-640-3444c2dd.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/2-2-960-3444c2dd.webp"
+      }
+    ]
+  },
+  "/Paare/2-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-3-480-baa9624b.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-3-640-baa9624b.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/2-3-960-baa9624b.webp"
+      }
+    ]
+  },
+  "/Paare/2-4.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-4-480-e4eb714b.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-4-640-e4eb714b.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/2-4-960-e4eb714b.webp"
+      }
+    ]
+  },
+  "/Paare/2-5.JPG.webp": {
+    "width": 962,
+    "height": 1440,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-5-jpg-480-bf008a98.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-5-jpg-640-bf008a98.webp"
+      }
+    ]
+  },
+  "/Paare/2-6.webp": {
+    "width": 1920,
+    "height": 1470,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-6-480-d4763863.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-6-640-d4763863.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/2-6-960-d4763863.webp"
+      }
+    ]
+  },
+  "/Paare/2-7.JPG.webp": {
+    "width": 970,
+    "height": 1452,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/2-7-jpg-480-21dad322.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/2-7-jpg-640-21dad322.webp"
+      }
+    ]
+  },
+  "/Paare/3-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-1-480-d16dfc77.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-1-640-d16dfc77.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-1-960-d16dfc77.webp"
+      }
+    ]
+  },
+  "/Paare/3-2.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-2-480-c5d1cf20.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-2-640-c5d1cf20.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-2-960-c5d1cf20.webp"
+      }
+    ]
+  },
+  "/Paare/3-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-3-480-05b3b24f.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-3-640-05b3b24f.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-3-960-05b3b24f.webp"
+      }
+    ]
+  },
+  "/Paare/3-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-4-480-6e4605c1.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-4-640-6e4605c1.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-4-960-6e4605c1.webp"
+      }
+    ]
+  },
+  "/Paare/3-5.webp": {
+    "width": 1920,
+    "height": 1499,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-5-480-99457efe.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-5-640-99457efe.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-5-960-99457efe.webp"
+      }
+    ]
+  },
+  "/Paare/3-6.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-6-480-125b39c6.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-6-640-125b39c6.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-6-960-125b39c6.webp"
+      }
+    ]
+  },
+  "/Paare/3-7.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/3-7-480-0b671461.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/3-7-640-0b671461.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/3-7-960-0b671461.webp"
+      }
+    ]
+  },
+  "/Paare/4-1.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-1-480-86d6010b.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/4-1-640-86d6010b.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/4-1-960-86d6010b.webp"
+      }
+    ]
+  },
+  "/Paare/4-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-2-480-16bef560.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/4-2-640-16bef560.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/4-2-960-16bef560.webp"
+      }
+    ]
+  },
+  "/Paare/4-3.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-3-480-c5d1cf20.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/4-3-640-c5d1cf20.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/4-3-960-c5d1cf20.webp"
+      }
+    ]
+  },
+  "/Paare/4-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-4-480-2fcb3f83.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/4-4-640-2fcb3f83.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/4-4-960-2fcb3f83.webp"
+      }
+    ]
+  },
+  "/Paare/4-5.webp": {
+    "width": 1920,
+    "height": 1608,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-5-480-cc3c2fa0.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/4-5-640-cc3c2fa0.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/paare/4-5-960-cc3c2fa0.webp"
+      }
+    ]
+  },
+  "/Paare/4-6.JPG.webp": {
+    "width": 660,
+    "height": 987,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-6-jpg-480-f66ae977.webp"
+      }
+    ]
+  },
+  "/Paare/4-7.JPG.webp": {
+    "width": 919,
+    "height": 1375,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/paare/4-7-jpg-480-789495c0.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/paare/4-7-jpg-640-789495c0.webp"
+      }
+    ]
+  },
+  "/Portrait/1-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/1-1-480-0291d558.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/1-1-640-0291d558.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/1-1-960-0291d558.webp"
+      }
+    ]
+  },
+  "/Portrait/1-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/1-2-480-36138b39.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/1-2-640-36138b39.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/1-2-960-36138b39.webp"
+      }
+    ]
+  },
+  "/Portrait/1-3.JPG.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/1-3-jpg-480-d95e3261.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/1-3-jpg-640-d95e3261.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/1-3-jpg-960-d95e3261.webp"
+      }
+    ]
+  },
+  "/Portrait/1-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/1-4-480-fe2fc9fb.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/1-4-640-fe2fc9fb.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/1-4-960-fe2fc9fb.webp"
+      }
+    ]
+  },
+  "/Portrait/2-1.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/2-1-480-6582d0e8.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/2-1-640-6582d0e8.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/2-1-960-6582d0e8.webp"
+      }
+    ]
+  },
+  "/Portrait/2-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/2-2-480-9a938a3d.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/2-2-640-9a938a3d.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/2-2-960-9a938a3d.webp"
+      }
+    ]
+  },
+  "/Portrait/2-3.webp": {
+    "width": 1920,
+    "height": 1536,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/2-3-480-ac552120.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/2-3-640-ac552120.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/2-3-960-ac552120.webp"
+      }
+    ]
+  },
+  "/Portrait/2-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/2-4-480-e7c4d3a8.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/2-4-640-e7c4d3a8.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/2-4-960-e7c4d3a8.webp"
+      }
+    ]
+  },
+  "/Portrait/3-1.JPG.webp": {
+    "width": 1045,
+    "height": 1564,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/3-1-jpg-480-c0635c6e.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/3-1-jpg-640-c0635c6e.webp"
+      }
+    ]
+  },
+  "/Portrait/3-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/3-2-480-06e774dc.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/3-2-640-06e774dc.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/3-2-960-06e774dc.webp"
+      }
+    ]
+  },
+  "/Portrait/3-3.JPG.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/3-3-jpg-480-561d37d5.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/3-3-jpg-640-561d37d5.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/3-3-jpg-960-561d37d5.webp"
+      }
+    ]
+  },
+  "/Portrait/3-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/3-4-480-fc823aff.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/3-4-640-fc823aff.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/3-4-960-fc823aff.webp"
+      }
+    ]
+  },
+  "/Portrait/4-1.JPG.webp": {
+    "width": 1040,
+    "height": 1556,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/4-1-jpg-480-733c9458.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/4-1-jpg-640-733c9458.webp"
+      }
+    ]
+  },
+  "/Portrait/4-2.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/4-2-480-536878ff.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/4-2-640-536878ff.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/4-2-960-536878ff.webp"
+      }
+    ]
+  },
+  "/Portrait/4-3.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/4-3-480-acf098f3.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/4-3-640-acf098f3.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/4-3-960-acf098f3.webp"
+      }
+    ]
+  },
+  "/Portrait/4-4.webp": {
+    "width": 1280,
+    "height": 1920,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/4-4-480-a3fad9c7.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/4-4-640-a3fad9c7.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/4-4-960-a3fad9c7.webp"
+      }
+    ]
+  },
+  "/Portrait/Hero_portrait.webp": {
+    "width": 2250,
+    "height": 1266,
+    "variants": [
+      {
+        "width": 480,
+        "src": "/img/portrait/hero-portrait-480-4d2c87f3.webp"
+      },
+      {
+        "width": 640,
+        "src": "/img/portrait/hero-portrait-640-4d2c87f3.webp"
+      },
+      {
+        "width": 960,
+        "src": "/img/portrait/hero-portrait-960-4d2c87f3.webp"
+      },
+      {
+        "width": 1600,
+        "src": "/img/portrait/hero-portrait-1600-4d2c87f3.webp"
+      }
+    ]
+  }
+}

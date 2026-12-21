@@ -1,4 +1,8 @@
-import { useEffect } from 'react';
+import { responsiveImage } from '@/lib/responsiveImage';
+
+// Das Bild fuellt die Box wie background-size: cover. Im Hochformat
+// bestimmt die Hoehe die dargestellte Breite, sonst die Seitenbreite.
+const HERO_SIZES = '(orientation: portrait) 100vh, 100vw';
 
 const PageHeader = ({
   headline,
@@ -10,28 +14,8 @@ const PageHeader = ({
   minHeight = 'lg', // 'sm', 'md', 'lg'
   verticalPosition = 'bottom', // 'bottom', 'lower-third'
   grayscale = false, // Apply grayscale filter to image
-  backgroundPosition = 'center', // CSS background-position value
+  backgroundPosition = 'center', // CSS position, wirkt als object-position
 }) => {
-  // Preload Hero-Bild für bessere SEO und Performance
-  useEffect(() => {
-    if (imageSrc) {
-      const link = document.createElement('link');
-      link.rel = 'preload';
-      link.as = 'image';
-      link.href = imageSrc;
-      link.fetchPriority = 'high';
-      link.setAttribute('data-hero-preload', 'true');
-      document.head.appendChild(link);
-
-      return () => {
-        // Cleanup: Remove preload link on unmount
-        const existingLink = document.querySelector(`link[data-hero-preload="true"][href="${imageSrc}"]`);
-        if (existingLink) {
-          document.head.removeChild(existingLink);
-        }
-      };
-    }
-  }, [imageSrc]);
   const heightClasses = {
     sm: 'h-[40vh] md:h-[50vh] min-h-[320px] md:min-h-[400px]',
     md: 'h-[48vh] md:h-[60vh] min-h-[400px] md:min-h-[500px]',
@@ -58,15 +42,14 @@ const PageHeader = ({
 
   return (
     <section className={`relative w-full ${heightClasses[minHeight]} flex items-end justify-center overflow-hidden`}>
-      {/* Background Image */}
-      <div
-        className={`absolute inset-0 bg-cover bg-no-repeat ${grayscale ? 'grayscale' : ''}`}
-        style={{ 
-          backgroundImage: `url(${imageSrc})`,
-          backgroundPosition: backgroundPosition
-        }}
-        role="img"
-        aria-label={imageAlt}
+      {/* Kopfbild als <img> statt CSS-Hintergrund: so kann der Browser per
+          srcset eine passende Groesse waehlen und findet das Bild sofort. */}
+      <img
+        {...responsiveImage(imageSrc, HERO_SIZES)}
+        alt={imageAlt}
+        className={`absolute inset-0 h-full w-full object-cover ${grayscale ? 'grayscale' : ''}`}
+        style={{ objectPosition: backgroundPosition }}
+        fetchPriority="high"
       />
 
       {/* Gradient Overlay */}

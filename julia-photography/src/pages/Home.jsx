@@ -1,9 +1,13 @@
 import { useNavigate } from 'react-router-dom';
 import Layout from '../components/layout/Layout';
 import { Hero234 } from '../components/hero234';
+import { responsiveImage } from '../lib/responsiveImage';
 import SEO from '../components/common/SEO';
 import useContactForm from '../hooks/useContactForm';
 import VoiceMemos from '../components/sections/VoiceMemos';
+
+// Kacheln: 45% von 80% Seitenbreite ab lg, darunter 80%.
+const TILE_SIZES = '(min-width: 1024px) 36vw, 80vw';
 
 const Home = () => {
   const navigate = useNavigate();
@@ -63,7 +67,8 @@ const Home = () => {
                   {/* Bild mit Hover-Effekt */}
                   <div className="absolute inset-0">
                     <img
-                      src="/LP_Paar.JPG"
+                      {...responsiveImage('/LP_Paar.JPG.webp', TILE_SIZES)}
+                      loading="lazy"
                       alt="Romantisches Paarshooting im goldenen Licht - Julia Mayr Photography"
                       className="w-full h-full object-cover transition-all duration-300 ease-out group-hover:scale-105 group-hover:brightness-90 group-active:scale-105 group-active:brightness-90"
                       style={{ objectPosition: 'center top' }}
@@ -124,7 +129,8 @@ const Home = () => {
                   {/* Bild mit Hover-Effekt */}
                   <div className="absolute inset-0">
                     <img
-                      src="/LP_Hochzeit.webp"
+                      {...responsiveImage('/LP_Hochzeit.webp', TILE_SIZES)}
+                      loading="lazy"
                       alt="Authentische Hochzeitsreportage - Emotionale Momente festgehalten"
                       className="w-full h-full object-cover transition-all duration-300 ease-out group-hover:scale-105 group-hover:brightness-90"
                     />
@@ -154,7 +160,8 @@ const Home = () => {
                   {/* Bild mit Hover-Effekt */}
                   <div className="absolute inset-0">
                     <img
-                      src="/LP_Portrait.webp"
+                      {...responsiveImage('/LP_Portrait.webp', TILE_SIZES)}
+                      loading="lazy"
                       alt="Individuelles Portraitshooting - Authentisch und natürlich"
                       className="w-full h-full object-cover transition-all duration-300 ease-out group-hover:scale-105 group-hover:brightness-90"
                     />
@@ -214,7 +221,8 @@ const Home = () => {
                   {/* Bild mit Hover-Effekt */}
                   <div className="absolute inset-0">
                     <img
-                      src="/LP_Family.webp"
+                      {...responsiveImage('/LP_Family.webp', TILE_SIZES)}
+                      loading="lazy"
                       alt="Lebendiges Familienshooting - Echte Emotionen und Verbindungen"
                       className="w-full h-full object-cover transition-all duration-300 ease-out group-hover:scale-105 group-hover:brightness-90"
                     />

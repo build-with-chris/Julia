@@ -3,6 +3,11 @@
 import { motion } from "framer-motion";
 import React, { useState } from "react";
 import LightboxModal from "./common/LightboxModal";
+import { responsiveImage } from "@/lib/responsiveImage";
+
+// Spaltenbreite der Galerie: 2 Spalten mobil, 4 ab md, im Container mit
+// hoechstens 1280px. Danach waehlt der Browser die passende Variante.
+const GALLERY_SIZES = "(min-width: 1280px) 300px, (min-width: 768px) 24vw, 50vw";
 
 /**
  * Gallery25 - Masonry Gallery Component
@@ -17,7 +22,11 @@ import LightboxModal from "./common/LightboxModal";
  * 
  * Neue Bilder hinzufügen:
  * - Einfach das `images`-Array erweitern mit Objekten: { src: '/path/to/image.webp', alt: 'Beschreibung' }
- * - Optional: { id: 1, src: '...', alt: '...', priority: true } für frühes Laden
+ * - Optional: { id: 1, src: '...', alt: '...', priority: true } für frühes Laden.
+ *   Nur setzen, wenn die Galerie ganz oben auf der Seite steht. Sonst nimmt
+ *   das Bild dem Kopfbild die Bandbreite weg.
+ * - Nach neuen Bildern `npm run responsive-images` laufen lassen, damit
+ *   kleinere Fassungen und Breite/Hoehe im Manifest stehen.
  * - Keine Höhen oder Orientierungen mehr nötig - das Layout passt sich automatisch an
  */
 const Gallery25 = ({ images = [], enableLightbox = false }) => {
@@ -93,12 +102,12 @@ const Gallery25 = ({ images = [], enableLightbox = false }) => {
                 - object-cover: Füllt den Container, behält Seitenverhältnis
               */}
               <img
+                {...responsiveImage(imageSrc, GALLERY_SIZES)}
                 className="w-full h-auto rounded-2xl object-cover"
-                src={imageSrc}
                 alt={imageAlt}
                 loading={image.priority ? 'eager' : 'lazy'}
                 decoding="async"
-                fetchpriority={image.priority ? 'high' : 'auto'}
+                fetchPriority={image.priority ? 'high' : 'auto'}
               />
             </motion.div>
           );
