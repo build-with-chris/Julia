@@ -5,7 +5,23 @@ import { routes } from './routes';
 // Jede Seite ist ein eigenes JS-Paket. Der Router kommt von aussen:
 // BrowserRouter im Browser (main.jsx), StaticRouter beim Vorrendern
 // (entry-server.jsx).
-const pages = routes.map((route) => ({ ...route, Page: lazy(route.load) }));
+const pages = routes.map((route) => ({ ...route, Page: lazy(() => loadPage(route)) }));
+
+// Nach einem Deployment gibt es die JS-Pakete der alten Version nicht mehr.
+// Wer die Seite noch offen hat, bekaeme beim Seitenwechsel eine weisse Seite.
+// Einmal neu laden holt die aktuelle Version der Zielseite; der Zeitstempel
+// verhindert eine Schleife, falls das Paket wirklich fehlt.
+function loadPage(route) {
+  return route.load().catch((error) => {
+    const lastReload = Number(sessionStorage.getItem('page-load-reload') || 0);
+    if (Date.now() - lastReload > 10000) {
+      sessionStorage.setItem('page-load-reload', String(Date.now()));
+      window.location.reload();
+      return new Promise(() => {});
+    }
+    throw error;
+  });
+}
 
 // Component to ensure scrolling is enabled on route changes
 function ScrollToTop() {

@@ -26,6 +26,8 @@ if (container.hasAttribute('data-prerendered')) {
 }
 
 // Wenn die Seite steht und der Browser Luft hat, die JS-Pakete der anderen
-// Seiten holen. Ein Klick ins Menue wechselt dann ohne Wartezeit.
+// Seiten holen. Ein Klick ins Menue wechselt dann ohne Wartezeit. Schlaegt das
+// fehl, kuemmert sich App.jsx beim Seitenwechsel darum.
 const whenIdle = window.requestIdleCallback || ((callback) => setTimeout(callback, 2000));
-window.addEventListener('load', () => whenIdle(() => routes.forEach((route) => route.load())), { once: true });
+const prefetch = () => routes.forEach((route) => route.load().catch(() => {}));
+window.addEventListener('load', () => whenIdle(prefetch), { once: true });
